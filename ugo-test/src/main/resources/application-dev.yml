@@ -1,0 +1,8 @@
+ugo:
+    enable: true
+    registry:
+      zookeeper:
+        address: localhost:2181
+        user-Name: admin
+        password: admin
+        root-Path: /ugo/demo
